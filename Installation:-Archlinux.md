@@ -3,10 +3,10 @@ system.
 
 ## Install System packages
 
-Install the [base-devel] group by running:
+Install the [base-devel] group and ruby by running:
 
 ```bash
-pacman -S base-devel
+pacman -S base-devel ruby
 ```
 
 ## Install Ruby, Rubygems and Rake
