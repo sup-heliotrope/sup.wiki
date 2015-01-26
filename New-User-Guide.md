@@ -1,6 +1,6 @@
 Welcome to Sup! Here's how to get started.
 
-First, try running `sup-mail`. Since this is your first time, you'll be
+First, try running `sup`. Since this is your first time, you'll be
 confronted with a mostly blank screen, and a notice at the bottom that
 you have no new messages. That's because Sup hasn't loaded
 anything into its index yet, and has no idea where to look for them
