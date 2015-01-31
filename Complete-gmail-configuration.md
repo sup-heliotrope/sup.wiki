@@ -186,7 +186,7 @@ And here're some more to read to make your mailing experience even better:
 
 ## Enable 2-way syncing of flags
 
-It is recommended that you follow the instructions on [[Using sup with other clients]|[Using-sup-with-other-clients] to enable 2-way syncing between sup and Gmail.
+It is recommended that you follow the instructions on [[Using sup with other clients]] to enable 2-way syncing between sup and Gmail.
 
 [MTA]: http://en.wikipedia.org/wiki/Message_transfer_agent
 [external offlineimap]: https://wiki.archlinux.org/index.php/Offlineimap#Running_offlineimap_in_the_background
