@@ -184,14 +184,9 @@ And here're some more to read to make your mailing experience even better:
 * [[Offlineimap tips and details|Offlineimap]]
 * [[More topics on advanced sup usage|Home#advanced-Usage]]
 
-## Switching cold turkey
+## Enable 2-way syncing of flags
 
-Unfortunately, any changes you make inside sup, like reading,
-archiving, deleting, etc, will not be reflected in GMail. In other
-words - the syncing is only one way. While there is some work in
-progress to support two-way syncing, it still currently means that
-the best way to use sup is to leave GMail's web interface from
-regular use.
+It is recommended that you follow the instructions on [[Using sup with other clients]|[Using-sup-with-other-clients]] to enable 2-way syncing between sup and Gmail.
 
 [MTA]: http://en.wikipedia.org/wiki/Message_transfer_agent
 [external offlineimap]: https://wiki.archlinux.org/index.php/Offlineimap#Running_offlineimap_in_the_background
