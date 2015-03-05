@@ -68,3 +68,4 @@ Using this information, you can add a second source manually, e.g. for the sup-t
   - sup
   - list
 ```
+Note that each source needs to have a unique `id` assigned to it, multiple maildirs having the same id may result in messages being removed from sup's index.
