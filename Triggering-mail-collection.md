@@ -1,7 +1,7 @@
 How to get sup to collect mail from remote servers.
-**\~/.sup/hooks/before-poll.rb**
+**\$XDG_CONFIG_HOME/sup/hooks/before-poll.rb**
 
-      File: ~/.sup/hooks/before-poll.rb
+      File: $XDG_CONFIG_HOME/sup/hooks/before-poll.rb
       Executes immediately before a poll for new messages commences.
       No variables.
 
@@ -44,7 +44,7 @@ A suggestion for `before-poll.rb` on a laptop
 If your internet connection comes and goes like when you are using a laptop, you may want to check for internet connectivity before running offlineimap. A simple (but probably not foolproof) way of doing this is as follows
 
 ```ruby
-#~/.sup/hooks/before-poll.rb
+#$XDG_CONFIG_HOME/sup/hooks/before-poll.rb
 
 system "ping -c2 www.yahoo.com &> /dev/null"
 

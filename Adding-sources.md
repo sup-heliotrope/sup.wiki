@@ -1,4 +1,4 @@
-sup stores your email sources in a YAML file called `$HOME/.sup/sources.yaml`. There are two ways to define sources: editing that file directly, or using the `sup-add` script.
+sup stores your email sources in a YAML file called `$XDG_CONFIG_HOME/sup/sources.yaml`. On most Linux installations this resolves to `~/.config/sup/sources.yaml`. There are two ways to define sources: editing that file directly, or using the `sup-add` script.
 
 ## Using the sup-add script
 This is the safest way to add sources. Call `sup-add --help` to see the options.

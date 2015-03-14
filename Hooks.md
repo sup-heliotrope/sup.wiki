@@ -68,7 +68,7 @@ Here is the full output of `sup --list-hooks`:
 
     after-poll
     ----------
-    File: ~/.sup/hooks/after-poll.rb
+    File: ~/.local/share/sup/hooks/after-poll.rb
     Executes immediately after a poll for new messages completes.
     Variables:
                        num: the total number of new messages added in this poll
@@ -86,7 +86,7 @@ Here is the full output of `sup --list-hooks`:
     
     async-edit
     ----------
-    File: ~/.sup/hooks/async-edit.rb
+    File: ~/.local/share/sup/hooks/async-edit.rb
     Runs when 'H' is pressed in async edit mode. You can run whatever code
     you want here - though the default case would be launching a text
     editor. Your hook is assumed to not block, so you should use exec() or
@@ -102,7 +102,7 @@ Here is the full output of `sup --list-hooks`:
     
     attribution
     -----------
-    File: ~/.sup/hooks/attribution.rb
+    File: ~/.local/share/sup/hooks/attribution.rb
     Generates an attribution ("Excerpts from Joe Bloggs's message of Fri Jan 11 09:54:32 -0500 2008:").
     Variables:
       message: a message object representing the message being replied to
@@ -112,14 +112,14 @@ Here is the full output of `sup --list-hooks`:
     
     before-add-message
     ------------------
-    File: ~/.sup/hooks/before-add-message.rb
+    File: ~/.local/share/sup/hooks/before-add-message.rb
     Executes immediately before a message is added to the index.
     Variables:
       message: the new message
     
     before-edit
     -----------
-    File: ~/.sup/hooks/before-edit.rb
+    File: ~/.local/share/sup/hooks/before-edit.rb
     Modifies message body and headers before editing a new message. Variables
     should be modified in place.
     Variables:
@@ -130,13 +130,13 @@ Here is the full output of `sup --list-hooks`:
     
     before-poll
     -----------
-    File: ~/.sup/hooks/before-poll.rb
+    File: ~/.local/share/sup/hooks/before-poll.rb
     Executes immediately before a poll for new messages commences.
     No variables.
     
     bounce-command
     --------------
-    File: ~/.sup/hooks/bounce-command.rb
+    File: ~/.local/share/sup/hooks/bounce-command.rb
     Determines the command used to bounce a message.
     Variables:
           from: The From header of the message being bounced
@@ -149,7 +149,7 @@ Here is the full output of `sup --list-hooks`:
     
     check-attachment
     ----------------
-    File: ~/.sup/hooks/check-attachment.rb
+    File: ~/.local/share/sup/hooks/check-attachment.rb
     Do checks on the attachment filename
     Variables:
     	filename: the name of the attachment
@@ -160,7 +160,7 @@ Here is the full output of `sup --list-hooks`:
     
     crypto-mode
     -----------
-    File: ~/.sup/hooks/crypto-mode.rb
+    File: ~/.local/share/sup/hooks/crypto-mode.rb
     Modifies cryptography settings based on header and message content, before
     editing a new message. This can be used to set, for example, default cryptography
     settings.
@@ -173,7 +173,7 @@ Here is the full output of `sup --list-hooks`:
     
     custom-search
     -------------
-    File: ~/.sup/hooks/custom-search.rb
+    File: ~/.local/share/sup/hooks/custom-search.rb
     Executes before a string search is applied to the index,
     returning a new search string.
     Variables:
@@ -181,7 +181,7 @@ Here is the full output of `sup --list-hooks`:
     
     detailed-headers
     ----------------
-    File: ~/.sup/hooks/detailed-headers.rb
+    File: ~/.local/share/sup/hooks/detailed-headers.rb
     Add or remove headers from the detailed header display of a message.
     Variables:
       message: The message whose headers are to be formatted.
@@ -192,7 +192,7 @@ Here is the full output of `sup --list-hooks`:
     
     extra-contact-addresses
     -----------------------
-    File: ~/.sup/hooks/extra-contact-addresses.rb
+    File: ~/.local/share/sup/hooks/extra-contact-addresses.rb
     A list of extra addresses to propose for tab completion, etc. when the
     user is entering an email address. Can be plain email addresses or can
     be full "User Name <email@domain.tld>" entries.
@@ -202,7 +202,7 @@ Here is the full output of `sup --list-hooks`:
     
     forward-attribution
     -------------------
-    File: ~/.sup/hooks/forward-attribution.rb
+    File: ~/.local/share/sup/hooks/forward-attribution.rb
     Generates the attribution for the forwarded message
     (["--- Begin forwarded message from John Doe ---",
     "--- End forwarded message ---"])
@@ -214,7 +214,7 @@ Here is the full output of `sup --list-hooks`:
 
     goto
     ----
-    File: ~/.sup/hooks/goto.rb
+    File: ~/.local/share/sup/hooks/goto.rb
     Open the uri given as a parameter.
     Variables:
           uri: The uri
@@ -223,7 +223,7 @@ Here is the full output of `sup --list-hooks`:
     
     gpg-expand-keys
     ---------------
-    File: ~/.sup/hooks/gpg-expand-keys.rb
+    File: ~/.local/share/sup/hooks/gpg-expand-keys.rb
     Runs when the list of encryption recipients is created, allowing you to
     replace a recipient with one or more GPGME recipients. For example, you could
     replace the email address of a mailing list with the key IDs that belong to
@@ -238,7 +238,7 @@ Here is the full output of `sup --list-hooks`:
     
     gpg-options
     -----------
-    File: ~/.sup/hooks/gpg-options.rb
+    File: ~/.local/share/sup/hooks/gpg-options.rb
     Runs before gpg is called, allowing you to modify the options (most
     likely you would want to add something to certain commands, like
     {:always_trust => true} to encrypting a message, but who knows).
@@ -251,21 +251,21 @@ Here is the full output of `sup --list-hooks`:
     
     index-mode-date-widget
     ----------------------
-    File: ~/.sup/hooks/index-mode-date-widget.rb
+    File: ~/.local/share/sup/hooks/index-mode-date-widget.rb
     Generates the per-thread date widget for each thread.
     Variables:
       thread: The message thread to be formatted.
     
     index-mode-size-widget
     ----------------------
-    File: ~/.sup/hooks/index-mode-size-widget.rb
+    File: ~/.local/share/sup/hooks/index-mode-size-widget.rb
     Generates the per-thread size widget for each thread.
     Variables:
       thread: The message thread to be formatted.
     
     keybindings
     -----------
-    File: ~/.sup/hooks/keybindings.rb
+    File: ~/.local/share/sup/hooks/keybindings.rb
     Add custom keybindings.
     Methods:
       modes: Hash from mode names to mode classes.
@@ -273,7 +273,7 @@ Here is the full output of `sup --list-hooks`:
     
     label-list-filter
     -----------------
-    File: ~/.sup/hooks/label-list-filter.rb
+    File: ~/.local/share/sup/hooks/label-list-filter.rb
     Filter the label list, typically to sort.
     Variables:
       counted: an array of counted labels.
@@ -282,7 +282,7 @@ Here is the full output of `sup --list-hooks`:
     
     label-list-format
     -----------------
-    File: ~/.sup/hooks/label-list-format.rb
+    File: ~/.local/share/sup/hooks/label-list-format.rb
     Create the sprintf format string for label-list-mode.
     Variables:
       width: the maximum label width
@@ -293,14 +293,14 @@ Here is the full output of `sup --list-hooks`:
     
     mark-as-spam
     ------------
-    File: ~/.sup/hooks/mark-as-spam.rb
+    File: ~/.local/share/sup/hooks/mark-as-spam.rb
     This hook is run when a thread is marked as spam
     Variables:
       thread: The message thread being marked as spam.
     
     mentions-attachments
     --------------------
-    File: ~/.sup/hooks/mentions-attachments.rb
+    File: ~/.local/share/sup/hooks/mentions-attachments.rb
     Detects if given message mentions attachments the way it is probable
     that there should be files attached to the message.
     Variables:
@@ -311,7 +311,7 @@ Here is the full output of `sup --list-hooks`:
     
     mime-decode
     -----------
-    File: ~/.sup/hooks/mime-decode.rb
+    File: ~/.local/share/sup/hooks/mime-decode.rb
     Decodes a MIME attachment into text form. The text will be displayed
     directly in Sup. For attachments that you wish to use a separate program
     to view (e.g. images), you should use the mime-view hook instead.
@@ -328,7 +328,7 @@ Here is the full output of `sup --list-hooks`:
     
     mime-view
     ---------
-    File: ~/.sup/hooks/mime-view.rb
+    File: ~/.local/share/sup/hooks/mime-view.rb
     Views a non-text MIME attachment. This hook allows you to run
     third-party programs for attachments that require such a thing (e.g.
     images). To instead display a text version of the attachment directly in
@@ -348,7 +348,7 @@ Here is the full output of `sup --list-hooks`:
     
     publish
     -------
-    File: ~/.sup/hooks/publish.rb
+    File: ~/.local/share/sup/hooks/publish.rb
     Executed when a message or a chunk is requested to be published.
     Variables:
          chunk: Redwood::Message or Redwood::Chunk::* to be published.
@@ -357,7 +357,7 @@ Here is the full output of `sup --list-hooks`:
     
     reply-from
     ----------
-    File: ~/.sup/hooks/reply-from.rb
+    File: ~/.local/share/sup/hooks/reply-from.rb
     Selects a default address for the From: header of a new reply.
     Variables:
       message: a message object representing the message being replied to
@@ -368,7 +368,7 @@ Here is the full output of `sup --list-hooks`:
     
     reply-to
     --------
-    File: ~/.sup/hooks/reply-to.rb
+    File: ~/.local/share/sup/hooks/reply-to.rb
     Set the default reply-to mode.
     Variables:
       modes: array of valid modes to choose from, which will be a subset of
@@ -380,7 +380,7 @@ Here is the full output of `sup --list-hooks`:
     
     search-list-filter
     ------------------
-    File: ~/.sup/hooks/search-list-filter.rb
+    File: ~/.local/share/sup/hooks/search-list-filter.rb
     Filter the search list, typically to sort.
     Variables:
       counted: an array of counted searches.
@@ -389,7 +389,7 @@ Here is the full output of `sup --list-hooks`:
     
     search-list-format
     ------------------
-    File: ~/.sup/hooks/search-list-format.rb
+    File: ~/.local/share/sup/hooks/search-list-format.rb
     Create the sprintf format string for search-list-mode.
     Variables:
       n_width: the maximum search name width
@@ -401,7 +401,7 @@ Here is the full output of `sup --list-hooks`:
     
     sendmail
     --------
-    File: ~/.sup/hooks/sendmail.rb
+    File: ~/.local/share/sup/hooks/sendmail.rb
     Sends the given mail. If this hook doesn't exist, the sendmail command
     configured for the account is used.
     The message will be saved after this hook is run, so any modification to it
@@ -414,7 +414,7 @@ Here is the full output of `sup --list-hooks`:
     
     shutdown
     --------
-    File: ~/.sup/hooks/shutdown.rb
+    File: ~/.local/share/sup/hooks/shutdown.rb
     Executes when sup is shutting down. May be run when sup is crashing,
     so don't do anything too important. Run before the label, contacts,
     and people are saved.
@@ -423,7 +423,7 @@ Here is the full output of `sup --list-hooks`:
     
     sig-output
     ----------
-    File: ~/.sup/hooks/sig-output.rb
+    File: ~/.local/share/sup/hooks/sig-output.rb
     Runs when the signature output is being generated, allowing you to
     add extra information to your signatures if you want.
     
@@ -435,7 +435,7 @@ Here is the full output of `sup --list-hooks`:
     
     signature
     ---------
-    File: ~/.sup/hooks/signature.rb
+    File: ~/.local/share/sup/hooks/signature.rb
     Generates a message signature.
     Variables:
           header: an object that supports string-to-string hashtable-style access
@@ -449,14 +449,14 @@ Here is the full output of `sup --list-hooks`:
     
     startup
     -------
-    File: ~/.sup/hooks/startup.rb
+    File: ~/.local/share/sup/hooks/startup.rb
     Executes at startup
     No variables.
     No return value.
     
     status-bar-text
     ---------------
-    File: ~/.sup/hooks/status-bar-text.rb
+    File: ~/.local/share/sup/hooks/status-bar-text.rb
     Sets the status bar. The default status bar contains the mode name, the buffer
     title, and the mode status. Note that this will be called at least once per
     keystroke, so excessive computation is discouraged.
@@ -473,7 +473,7 @@ Here is the full output of `sup --list-hooks`:
     
     terminal-title-text
     -------------------
-    File: ~/.sup/hooks/terminal-title-text.rb
+    File: ~/.local/share/sup/hooks/terminal-title-text.rb
     Sets the title of the current terminal, if applicable. Note that this will be
     called at least once per keystroke, so excessive computation is discouraged.
     
@@ -482,7 +482,7 @@ Here is the full output of `sup --list-hooks`:
     
     time-to-nice-string
     -------------------
-    File: ~/.sup/hooks/time-to-nice-string.rb
+    File: ~/.local/share/sup/hooks/time-to-nice-string.rb
     Formats time nicely as string.
     Variables:
       time: The Time instance to be formatted.

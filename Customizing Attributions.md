@@ -15,7 +15,7 @@ The forward attribution can be customized in the `forward-attribution` hook:
 ```
 forward-attribution
 -------------------
-File: .sup/hooks/forward-attribution.rb
+File: ~/.local/share/sup/hooks/forward-attribution.rb
 Generates the attribution for the forwarded message
 (["--- Begin forwarded message from John Doe ---",
   "--- End forwarded message ---"])
@@ -44,7 +44,7 @@ The attribution for replies can be customized in the `attribution` hook:
 ```
 attribution
 -----------
-File: .sup/hooks/attribution.rb
+File: ~/.local/share/sup/hooks/attribution.rb
 Generates an attribution ("Excerpts from Joe Bloggs's message of Fri Jan 11
 09:54:32 -0500 2008:").
 Variables:

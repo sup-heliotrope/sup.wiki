@@ -14,7 +14,7 @@ The `:edit_signature:` configuration option enables or disables manual editing o
 A more flexible approach to generate signatures is the signature hook:
 
 ```
-File: /home/ruthard/.sup/hooks/signature.rb
+File: ~/.local/share/sup/hooks/signature.rb
 Generates a message signature.
 Variables:
       header: an object that supports string-to-string hashtable-style access

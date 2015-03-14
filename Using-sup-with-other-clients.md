@@ -21,7 +21,7 @@ Although no problems are expected during these steps, it's always a good idea to
 
 sup needs to be already set up correctly. If you're a new user, please have a look at the [New User Guide](https://github.com/sup-heliotrope/sup/wiki/New-User-Guide) first.
 
-Make sure sup is not running and open the file `$HOME/.sup/config.yaml`. Check if you have the following setting:
+Make sure sup is not running and open the file `$XDG_CONFIG_HOME/sup/config.yaml`. Check if you have the following setting:
 ```yaml
 :sync_back_to_maildir: false
 ```
@@ -60,7 +60,7 @@ Once sup is happy with your configuration and starts without complaining, you do
 
 ## Source-Specific Synchronization Configuration
 
-You can disable synchronization for certain sources. When [adding new sources](https://github.com/sup-heliotrope/sup/wiki/Adding-sources) via `sup-add`, you will be prompted if you wish to enable synchronization for each Maildir source - just answer "no". For existing sources, you can update the file `$HOME/.sup/sources.yaml` and add the following setting:
+You can disable synchronization for certain sources. When [adding new sources](https://github.com/sup-heliotrope/sup/wiki/Adding-sources) via `sup-add`, you will be prompted if you wish to enable synchronization for each Maildir source - just answer "no". For existing sources, you can update the file `$XDG_CONFIG_HOME/sup/sources.yaml` and add the following setting:
 ```yaml
 sync_back: false
 ```
@@ -78,9 +78,9 @@ Yes. The master state is in sup and is only written to your Maildir sources via 
 
 ### I told sup to stop complaining about unsynchronized accounts, but I'd like to enable it again!
 
-Just delete the file `$HOME/.sup/sync-back-ok` and perform Step 2 again.
+Just delete the file `$XDG_CONFIG_HOME/sup/sync-back-ok` and perform Step 2 again.
 
 ### I used an old version of the experimental `maildir-sync` branch and now I'm getting warnings during startup!
 
-The file `$HOME/.sup/sync-back-ok` contains different information now. Just delete it and perform Step 2 again.
+The file `$XDG_CONFIG_HOME/sup/sync-back-ok` contains different information now. Just delete it and perform Step 2 again.
  

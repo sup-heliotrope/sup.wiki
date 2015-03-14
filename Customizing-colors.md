@@ -1,5 +1,5 @@
 The default colors can be overridden by adding entries to
-`$HOME/.sup/colors.yaml`. This file does not exist and must be created by the
+`$XDG_CONFIG_HOME/sup/colors.yaml`. This file does not exist and must be created by the
 user.  Only overridden values need to be added to `colors.yaml`, not all of
 them.
 

@@ -1,10 +1,10 @@
 # Emacs Integration
 
 To configure Sup to use Emacs as an editor, set _:editor:_ in
-_~/.sup/config.yaml_ to the `emacs` command.  Alternatively, use `emacs
+_$XDG_CONFIG_HOME/sup/config.yaml_ to the `emacs` command.  Alternatively, use `emacs
 -nw` to run Emacs in text mode.
 
-Excerpt from _~/.sup/config.yaml_:
+Excerpt from _$XDG_CONFIG_HOME/sup/config.yaml_:
 
 ```yaml
 :editor: emacs -nw

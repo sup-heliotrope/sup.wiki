@@ -2,7 +2,7 @@ How to get sup to notify on new messages.
 
 ## hooks/after-poll.rb
 
-      File: ~/.sup/hooks/after-poll.rb
+      File: $XDG_CONFIG_HOME/sup/hooks/after-poll.rb
       Executes immediately after a poll for new messages completes.
       Variables:
                          num: the total number of new messages added in this poll

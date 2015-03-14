@@ -39,11 +39,11 @@ Alternatively, you can just re-login to X (the gpg-agent is usually started with
 
 ## Relevant Hooks
 
-Trusting all keys for sending, this can be achieved by adding a hook in the file ~/.sup/hooks/gpg-options.rb
+Trusting all keys for sending, this can be achieved by adding a hook in the file $XDG_CONFIG_HOME/sup/hooks/gpg-options.rb
 
     gpg-options
     --------
-    File: /home/user/.sup/hooks/gpg-options.rb
+    File: ~/.local/share/sup/hooks/gpg-options.rb
     Runs before gpg is called, allowing you to modify the options (most
     likely you would want to add something to certain commands, like
     {:always_trust => true} to encrypting a message, but who knows).
@@ -66,11 +66,11 @@ Note that the "!" at the end of "merge!" is important ...
 
 ## Always sign and/or encrypt to certain addresses
 
-You can set this up using hooks if you put some stuff in ~/.sup/hooks/crypto-mode.rb :
+You can set this up using hooks if you put some stuff in $XDG_CONFIG_HOME/sup/hooks/crypto-mode.rb :
 
     crypto-mode
     -----------
-    File: /home/mish/.sup/hooks/crypto-mode.rb
+    File: ~/.local/share/sup/hooks/crypto-mode.rb
     Modifies cryptography settings based on header and message content, before
     editing a new message. This can be used to set, for example, default cryptography
     settings.
@@ -108,11 +108,11 @@ Use case is an occasionally used address for outgoing mail which is not associat
 
 When encrypting mail to a mailing list, you may want to encrypt the message using the public keys of all list members. This is what the [gnupg --group](http://www.gnupg.org/documentation/manuals/gnupg/GPG-Key-related-Options.html#GPG-Key-related-Options) option does.
 
-With sup, you can achieve the same using the ~/.sup/hooks/gpg-expand-keys.rb hook :
+With sup, you can achieve the same using the $XDG_CONFIG_HOME/sup/hooks/gpg-expand-keys.rb hook :
 
     gpg-expand-keys
     ---------------
-    File: ~/.sup/hooks/gpg-expand-keys.rb
+    File: $XDG_CONFIG_HOME/sup/hooks/gpg-expand-keys.rb
     Runs when the list of encryption recipients is created, allowing you to
     replace a recipient with one or more GPGME recipients. For example, you could
     replace the email address of a mailing list with the key IDs that belong to
