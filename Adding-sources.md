@@ -53,13 +53,13 @@ Executing the command above will add this to your `sources.yaml`:
 Using this information, you can add a second source manually, e.g. for the sup-talk mailing list. Entries will be archived and labelled with `sup` and `list` automatically:
 ```yaml
 --- 
-- !masanjin.net,2006-10-01/Redwood/Maildir 
+- !supmua.org,2006-10-01/Redwood/Maildir 
   uri: maildir:/home/User/Mail/Inbox
   usual: true
   archived: false
   id: 1
   labels: []
-- !masanjin.net,2006-10-01/Redwood/Maildir 
+- !supmua.org,2006-10-01/Redwood/Maildir 
   uri: maildir:/home/User/Mail/sup-talk
   usual: true
   archived: true
