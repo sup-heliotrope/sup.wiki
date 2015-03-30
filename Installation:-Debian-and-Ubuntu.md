@@ -28,27 +28,16 @@ apt-get install build-essential libncursesw5-dev uuid-dev zlib1g-dev
   - Install system Ruby: run `apt-get install ruby-full rubygems rake`.
   - _Or_ install Ruby via [rvm] or [rbenv].
 
-### `rake1.8` issue
-
-If you're using system Ruby of 1.8,
-You have to do this before going for the next step:
-
-```bash
-ln -s /usr/bin/rake /usr/local/bin/rake1.8
-```
-
 ### Install Sup via rubygems
 
 ```bash
 gem install sup # sudo is not needed if not using system ruby
-# On Debian 6.0 with ruby1.9.1-full
-gem1.9.1 install sup
 ```
 
 ### Rubygems `PATH` issue on old systems
 
 On Debian 6.0 and lower (and other old Ubuntu systems),
-You'll have to manually add `/var/lib/gems/1.9.1/bin` to `PATH`
+You'll have to manually add `/var/lib/gems/2.X.X/bin` to `PATH`
 environment variable. Or you'll get an `command not found` error when
 running `sup`.
 
