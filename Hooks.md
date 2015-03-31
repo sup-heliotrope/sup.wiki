@@ -46,7 +46,7 @@ The full list of hooks (with links to relevant pages) is:
 * mentions-attachments - see [[Mentions Attachments]] for an example
 * mime-decode - see [[Viewing Attachments]] for an example
 * mime-view - see [[Viewing Attachments]] or [[Mac OSX]] for an example
-* publish
+* publish - see [preprocessing and viewing attachments locally](https://github.com/wscheele/sup-hooks/blob/master/publish.rb) or [viewing attachments via URL](https://gist.github.com/terotil/b4688f7529df21ac82e1) for an example
 * reply-from
 * reply-to
 * search-list-filter
