@@ -1,6 +1,6 @@
 ## Ruby Gems
 
-Ensure Ruby and [[RubyGems]] are [upgraded](http://www.google.com/search?q=mac+os+x+upgrade+ruby+gems). And that you have a recent ncurses installed (see below), make sure your ruby version is supported by sup (_currently Ruby version 2.0 has [problems](https://github.com/sup-heliotrope/sup/issues/191), use Ruby 1.9.3_).
+Ensure Ruby and [[RubyGems]] are [upgraded](http://www.google.com/search?q=mac+os+x+upgrade+ruby+gems). And that you have a recent ncurses installed (see below), make sure your ruby version is supported by sup (_currently Ruby versions other than 1.9.3 and 2.1.2 have [problems](https://github.com/sup-heliotrope/sup/issues/191)_).
 
 Then install the sup gem:
 ```
