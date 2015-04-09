@@ -24,7 +24,7 @@ A useful tutorial for setting up homebrew with rvm and everything can be found a
 
 ### Troubleshooting ncurses issues
 * Make sure you have no other ncurses gems installed ([#69](https://github.com/sup-heliotrope/sup/issues/69))
-* Make sure that you run Ruby 1.9.3 ([#191](https://github.com/sup-heliotrope/sup/issues/191))
+* Make sure that you run Ruby 1.9.3 or 2.1.2 ([#191](https://github.com/sup-heliotrope/sup/issues/191))
 
 ## Sending Mail
 
