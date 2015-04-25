@@ -15,7 +15,14 @@ This contains `Ruby`, and `rubygems`.
 This should be easy:
 
 ```
-gem i sup
+gem install sup
+```
+
+If you run into errors, you may find it helpful to install `xapian-ruby` first:
+
+```
+gem install xapian-ruby
+gem install sup
 ```
 
 ## Next step
