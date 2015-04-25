@@ -18,7 +18,7 @@ This should be easy:
 gem install sup
 ```
 
-If you run into errors, you may find it helpful to install `xapian-ruby` first:
+If you run into errors, particularly getting stuck on building the `xapian-ruby` native extension, you may find it helpful to install `xapian-ruby` first:
 
 ```
 gem install xapian-ruby
