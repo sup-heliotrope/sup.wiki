@@ -42,6 +42,11 @@ It presents an interface of a list of threads, which are each hierarchical colle
 -h, \--help
 :   Show brief help message
 
+# ENVIRONMENT
+
+SUP\_LOG\_LEVEL
+:   Set log level verbosity. Valid values ordered by decresing verbosity: debug info warn error. Default log level is info.
+
 # FILES
 
 $HOME/.sup/config.yaml
