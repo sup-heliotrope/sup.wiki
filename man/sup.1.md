@@ -47,6 +47,10 @@ It presents an interface of a list of threads, which are each hierarchical colle
 SUP\_LOG\_LEVEL
 :   Set log level verbosity. Valid values ordered by decresing verbosity: debug info warn error. Default log level is info.
 
+SUP\_BASE\
+:   Specify home directory for configuration files and xapian index,
+defaults to: $HOME/.sup.
+
 # FILES
 
 $HOME/.sup/config.yaml
