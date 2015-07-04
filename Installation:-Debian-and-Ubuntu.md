@@ -33,6 +33,8 @@ apt-get install build-essential libncursesw5-dev uuid-dev zlib1g-dev
 ```bash
 gem install sup # sudo is not needed if not using system ruby
 ```
+Note: On a freshly set-up Debian 8.1 with a virgin ruby installation, you might get an error while trying to install the latest version of Sup, which is thanks to a missing library (xapian). Easily fixed by fetching the native Debian version straight from the repository (`apt-get install ruby-xapian`) and running the above commands again ;)
+
 
 ### Rubygems `PATH` issue on old systems
 
