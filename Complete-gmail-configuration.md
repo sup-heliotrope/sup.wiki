@@ -182,7 +182,7 @@ And here're some more to read to make your mailing experience even better:
 * [[Securely store password]]
 * [Run offlineimap outside of sup][external offlineimap]
 * [[Offlineimap tips and details|Offlineimap]]
-* [[More topics on advanced sup usage|Home#advanced-Usage]]
+* [[More topics on advanced sup usage|Home#advanced-usage]]
 
 ## Enable 2-way syncing of flags
 
