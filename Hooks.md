@@ -32,7 +32,7 @@ The full list of hooks (with links to relevant pages) is:
 * crypto-mode - see [[GPG]] for more info
 * custom-search
 * detailed-headers
-* extra-contact-addresses
+* extra-contact-addresses - see [[External contacts search]]
 * forward-attribution - see [[Customizing Attributions]]
 * goto - see [[Follow an uri]]
 * gpg-expand-keys - see [[GPG]] for more info
