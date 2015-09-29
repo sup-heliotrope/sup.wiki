@@ -86,7 +86,7 @@ Now you can download your mails locally with `mbsync 'name_of_Channel'`.
 run sup -l and make sure your version of sup supports the
 extra-contact-addresses hook. This is only tested against 10.6
 (Snow Lepoard) copy and paste this into your
-`$XDG_CONFIG_HOME/sup/hooks/extra-contact-addresses.rb` file:
+`~/.sup/hooks/extra-contact-addresses.rb` file:
 
       contacts=[]
      `sqlite3 -separator ':' ~/Library/Application\\ Support/AddressBook/AddressBook-v22.abcddb "select e.ZADDRESSNORMALIZED,p.ZFIRSTNAME,p.ZLASTNAME,p.ZORGANIZATION from ZABCDRECORD as p,ZABCDEMAILADDRESS as e WHERE e.ZOWNER = p.Z_PK;" | awk -F":" '{print $2" "$3" "$4 , "<"$1">"}'`.each { |c|

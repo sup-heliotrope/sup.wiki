@@ -3,7 +3,7 @@ arrive.
 
     before-add-message
     ------------------
-    File: ~/.local/share/sup/hooks/before-add-message.rb
+    File: ~/.sup/hooks/before-add-message.rb
     Executes immediately before a message is added to the index.
     Variables:
       message: the new message

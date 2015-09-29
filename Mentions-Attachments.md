@@ -1,7 +1,7 @@
 ```
 mentions-attachments
 --------------------
-File: ~/.local/share/sup/hooks/mentions-attachments.rb
+File: /home/user/.sup/hooks/mentions-attachments.rb
 Detects if given message mentions attachments the way it is probable
 that there should be files attached to the message.
 Variables:

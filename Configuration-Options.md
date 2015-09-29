@@ -1,5 +1,5 @@
 Sup will generate a complete configuration file
-(\$XDG_CONFIG_HOME/sup/config.yaml) with default settings for all the options the
+(\~/.sup/config.yaml) with default settings for all the options the
 very first time you run it. If you've been using Sup for a while,
 you may be missing some options that have been added since your
 config.yaml file was generated.

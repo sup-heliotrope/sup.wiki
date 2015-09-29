@@ -99,7 +99,7 @@ mails!
 
 ## Fetching mails
 
-Create a file at `$XDG_CONFIG_HOME/sup/hooks/before-poll.rb` with the following Ruby
+Create a file at `~/.sup/hooks/before-poll.rb` with the following Ruby
 code:
 
 ```ruby
@@ -152,7 +152,7 @@ $ echo Wheee! | msmtp user@domail.com
 
 ## Configuring Sup to use msmtp
 
-In `$XDG_CONFIG_HOME/sup/config.yaml`, for each account, search for `sendmail` and modify
+In `~/.sup/config.yaml`, for each account, search for `sendmail` and modify
 the lines you've found to make them like this:
 
 ```

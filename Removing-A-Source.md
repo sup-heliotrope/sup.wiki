@@ -4,12 +4,12 @@ Sup doesn't have a command to remove a source, but you can effectively do so by 
 
 1. Back up your sup configuration directory, so when something goes wrong, you can try again.
 
-        $ cd $XDG_CONFIG_HOME
-        $ cp -r sup sup_backup
+        $ cd ~
+        $ cp -r .sup .sup_backup
 
 1. Go to the sup configuration directory in your home directory.
 
-        $ cd $XDG_CONFIG_HOME/sup
+        $ cd ~/.sup
 
 1. Dump sup's index. This stores the state of all mails like labels and read status to a text file.
 

@@ -12,7 +12,7 @@ They come in two flavours, the original [msmtpqueue](http://sourceforge.net/p/ms
 After putting msmtpq and msmtp-queue in a directory on your path and making them executable (chmod +x)
 change the sendmail lines in your config.yaml to
 ```yaml
-file: $XDG_CONFIG_HOME/sup/config.yaml
+file: .sup/.config.yaml
   :sendmail: msmtpq --account=account_name -t
 ```
 and msmtpq will queue the mail for you.

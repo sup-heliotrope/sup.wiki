@@ -73,7 +73,7 @@ end
 @last_fetchmail_time = Time.now
 ```
 
-using the following setting in `$XDG_CONFIG_HOME/sup/config.yaml`:
+using the following setting in `~/.sup/config.yaml`:
 
 ```Yaml
 :poll-intervall: 300
