@@ -83,6 +83,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[UTF-8 issues]]
 * [[CtrlY]]
 * [[YAML error while starting sup]]
+* [[ncurses dependency update]]
 
 ## Sup development
 
