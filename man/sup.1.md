@@ -19,7 +19,10 @@ It presents an interface of a list of threads, which are each hierarchical colle
 # OPTIONS
 
 -l, \--list-hooks
-:   List all hooks and descriptions, and quit.
+:   List all hooks and descriptions, and quit. Use --hooks-matching to filter
+
+-m, \--hooks-matching=\<s\>
+:  If given, list all hooks and descriptions matching the given pattern. Needs the --list-hooks option (default: )
 
 -n, \--no-threads
 :   Turn off threading. Helps with debugging. (Necessarily disables background polling for new messages.)
