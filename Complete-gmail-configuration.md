@@ -112,7 +112,7 @@ Including:
 
 * When sup starts
 * When sup polls by the `poll_interval` config value
-* When you asks sup to poll for mails instantly
+* When you ask sup to poll for mails instantly
 
 ## Configuring msmtp
 
