@@ -1,3 +1,7 @@
+[[Secure usage of Sup]]
+
+---
+
 Discovered by joernchen of Phenoelit (http://phenoelit.de)
 
 His report:
