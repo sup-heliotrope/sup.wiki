@@ -12,7 +12,6 @@ Note that installing sup via both your native package manager and using instruct
 #### Migration and release specific instructions
 * [[Migration-0.13-to-0.14]] (or later)
 * [[Using Sup with other clients]] (when upgrading to 0.15: optional maildir flag/state synchronization)
-* Sup does not work (as of today 19. February 2017) with the current ruby 2.4.0 release, due to an incompatibility between the underlying xapian search enging and ruby 2.4.0. Until this incompatibility is fixed, use ruby 2.3 to run sup
 
 ### Platform specific instructions
 
@@ -85,6 +84,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[CtrlY]]
 * [[YAML error while starting sup]]
 * [[ncurses dependency update from 5 to 6]]
+* Sup does not work (as of today 19. February 2017) with the current ruby 2.4.0 release, due to an incompatibility between the underlying xapian search enging and ruby 2.4.0. Until this incompatibility is fixed, use ruby 2.3 to run sup
 
 ## Sup development
 
