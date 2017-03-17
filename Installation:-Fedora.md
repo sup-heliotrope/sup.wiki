@@ -6,7 +6,7 @@ You might want to prepend commands with sudo where root access is needed.
 ## Install system packages
 
 ```bash
-yum install gcc gcc-c++ ncurses-devel libuuid-devel libuuid zlib-devel
+yum install gcc gcc-c++ ncurses-devel libuuid-devel libuuid zlib-devel redhat-rpm-config
 ```
 
 ## Install Ruby, Rubygems, and Rake
