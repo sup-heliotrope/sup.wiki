@@ -27,7 +27,7 @@ Searches containing multiple words are treated as an "OR" search. If you want to
 
 Specific message fields can be searched by using <field name\>:<query\>, e.g.: `label:ruby-talk`, or `from:matz@ruby-lang.org`. (Fields include: `body`, `from`, `to`, `subject`, `label`, and others.)
 
-###Attachments
+### Attachments
 Search for all emails with attachments using `has:attachment` (mails with attachments automatically get labelled with the label `attachment` when indexed). Specific filetypes can be searched for using `has:attachment filetype:pdf`. You can also specify filenames using `filename:somefile.txt`.
 
 Spaces in filenames require parentheses around the filename: `filename:(some file with spaces.txt)`.
