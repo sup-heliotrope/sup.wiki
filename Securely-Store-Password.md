@@ -34,7 +34,7 @@ Now you can store your password securely via Python:
 ```sh
 $ python -c "import keyring; keyring.set_password('gmail', 'personal', 'PASSWORD')"
 # Test that the password is successfully stored:
-$ python -c "import keyring; print keyring.get_password('gmail', 'personal')"
+$ python -c "import keyring; print(keyring.get_password('gmail', 'personal'))"
 PASSWORD
 ```
 
@@ -76,7 +76,7 @@ account personal
 # Again, comment out or remove the `password` line
 # password PASSWORD
 # Use passwordeval instead:
-passwordeval python -c "import keyring; print keyring.get_password('gmail', 'personal')"
+passwordeval python -c "import keyring; print(keyring.get_password('gmail', 'personal'))"
 ```
 
 Easy, isn't it?
