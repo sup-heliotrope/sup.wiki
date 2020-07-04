@@ -1,6 +1,6 @@
 Checklist:
 
-* Generate new CONTRIBUTORS: [git-rank-contributors](https://gitorious.org/willgit/mainline/blobs/master/bin/git-rank-contributors)
+* Generate new CONTRIBUTORS: [git-rank-contributors](https://github.com/jwiegley/git-scripts/blob/master/git-rank-contributors)
 * Update [ReleaseNotes](https://github.com/sup-heliotrope/sup/blob/develop/ReleaseNotes)
 * Update [History.txt](https://github.com/sup-heliotrope/sup/blob/develop/History.txt)
 * Create release branch (not necessarily to be published)
