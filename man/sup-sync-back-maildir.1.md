@@ -73,7 +73,7 @@ You are welcome to submit bug reports to the Sup issue tracker, located at
 # CONTACT INFORMATION
 
 The Sup web page:
-:   <http://supmua.org/>
+:   <https://sup-heliotrope.github.io/>
 
 Code repository:
 :   <https://github.com/sup-heliotrope/sup/>
