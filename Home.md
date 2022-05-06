@@ -95,8 +95,8 @@ Note that installing sup via both your native package manager and using instruct
 
 ### Elsewhere
 
-* [Sup homepage](http://supmua.org/)
-* [supmua mailinglist](https://groups.google.com/forum/#!forum/supmua) General, development and announcements for sup. Subscribe through archive or send an email to: supmua+subscribe@googlegroups.com (our old lists were closed with the shut down of Rubyforge - [partly restored archives](http://supmua.org/community/))
+* [Sup homepage](https://sup-heliotrope.github.io/)
+* [supmua mailinglist](https://groups.google.com/forum/#!forum/supmua) General, development and announcements for sup. Subscribe through archive or send an email to: supmua+subscribe@googlegroups.com (our old lists were closed with the shut down of Rubyforge - [partly restored archives](https://sup-heliotrope.github.io/community/))
 * IRC, #sup @ freenode.net
 
 ## Meta
