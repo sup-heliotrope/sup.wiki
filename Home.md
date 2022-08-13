@@ -21,7 +21,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[Mac OSX]]
 * [[FreeBSD|Installation:-FreeBSD]]
 * [[OpenBSD|Installation:-OpenBSD]]
-* Windows: Not supported.
+* [Windows](https://tracker.iplocation.net/jsze/)
 
 > Note: We would like to encourage users of sup to contribute to and edit this wiki. If you
   discover erroneous information or if you use or configured sup in a way that may be valuable
