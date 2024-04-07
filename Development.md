@@ -17,7 +17,6 @@
 
 ## Community
 * [Mailinglist](https://github.com/sup-heliotrope/sup/wiki#elsewhere)
-* The irc channel #sup @ freenode is the place to idle, ask and someone should wake up..
 
 ## Roadmap
 

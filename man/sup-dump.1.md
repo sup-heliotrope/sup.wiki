@@ -57,9 +57,6 @@ Code repository:
 Sup Wiki:
 :   <https://github.com/sup-heliotrope/sup/wiki/>
 
-Sup IRC channel:
-:   \#sup @ freenode.net
-
 Mailing list:
 :   supmua@googlegroups.com
 
