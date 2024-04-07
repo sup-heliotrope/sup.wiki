@@ -84,6 +84,7 @@ Note that installing sup via both your native package manager and using instruct
 * [[CtrlY]]
 * [[YAML error while starting sup]]
 * [[ncurses dependency update from 5 to 6]]
+* [[OutOfSyncSourceError]]
 
 ## Sup development
 
