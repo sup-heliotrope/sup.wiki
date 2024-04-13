@@ -26,6 +26,23 @@ Also, ruby's header files are required since we need to build some
 You can install Ruby via either your system's native package manager or
 3rd-party tools like [rvm] or [rbenv].
 
+## Xapian Ruby bindings
+
+By default, Sup will try to install the
+[xapian-ruby](https://rubygems.org/gems/xapian-ruby) gem,
+which bundles a copy of the Xapian bindings for Ruby
+and builds them from source.
+
+You may prefer to install the Xapian bindings from
+your system package manager instead, or build them
+[from source](https://xapian.org/docs/bindings/ruby/),
+if the xapian-ruby gem is not working.
+In these cases, set `SUP_SKIP_XAPIAN_GEM_INSTALL`
+in your environment when you install Sup.
+This will skip the dependency on the xapian-ruby gem.
+You will need to ensure the Xapian bindings are visible
+in `RUBYLIB` when running Sup.
+
 ## Other dependencies in Ruby
 
 Now you can just install sup via `gem i sup` and rubygems can install all
