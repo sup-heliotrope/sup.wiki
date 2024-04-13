@@ -3,9 +3,9 @@
 1. `$ wget http://oligarchy.co.uk/xapian/1.4.5/xapian-bindings-1.4.5.tar.xz && tar xfz xapian-bindings-1.4.5.tar.xz && cd xapian-bindings-1.4.5 && ./configure CXX="clang++ -std=c++11 -stdlib=libc++" && make`
 1. `$ sudo make install`
 1. `$ cd (directory for sup source)`
-1. `(optional) `$ sudo pkg_add gnupg-2.2.8`
-1. `(optional) `$ sudo gem install gpgme -- --use-system-libraries`
-1. `$ sudo gem install sup`
+1. (optional) `$ sudo pkg_add gnupg-2.2.8`
+1. (optional) `$ sudo gem install gpgme -- --use-system-libraries`
+1. `$ sudo env SUP_SKIP_XAPIAN_GEM_INSTALL= gem install sup`
 1. `$ sup-config`
 1. `$ sup`
 
