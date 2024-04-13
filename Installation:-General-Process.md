@@ -18,27 +18,13 @@ Also, a C/C++ compiler like GCC or clang is needed.
 ## Ruby
 
 Sup runs on [MRI Ruby](http://www.ruby-lang.org/).
-Currently both 1.8.7 and 1.9.3 are supported but it's highly recommended to
-use 1.9.3.
+Ruby versions from 2.0 onwards are supported, but only 2.4+ are regularly tested.
 
 Also, ruby's header files are required since we need to build some
 [extenions].
 
 You can install Ruby via either your system's native package manager or
 3rd-party tools like [rvm] or [rbenv].
-
-## Rubygems
-
-[Rubygems] is the package manager for Ruby. It is distributed with Ruby
-since 1.9+. Make sure you have a version >= 2.0.2 because earlier versions had a bug.
-
-## Rake
-
-Required when installing ruby-xapian binding.
-This is part of Ruby distribution since 1.9+.
-
-Both rubygems and rake can probably be installed via your system's native
-package manager if you're stuck with Ruby 1.8.
 
 ## Other dependencies in Ruby
 
