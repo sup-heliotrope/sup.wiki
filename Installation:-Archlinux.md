@@ -24,6 +24,10 @@ If you run into errors, particularly getting stuck on building the `xapian-ruby`
 gem install xapian-ruby
 gem install sup
 ```
+## Alternative install by AUR helper
+```
+paru/yay/other -S sup
+```
 
 ## Next step
 
