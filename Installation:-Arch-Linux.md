@@ -1,14 +1,15 @@
-This page describes how to install sup 0.21.x on an up-to-date Archlinux
+This page describes how to install Sup on an up-to-date Arch Linux
 system.
 
-## Install System packages
+## Install system packages
 
-Install the [base-devel] group by running:
+Install prerequisite packages by running:
 
 ```bash
-pacman -S base-devel
+pacman -S base-devel ruby-erb
 ```
-This contains `Ruby`, and `rubygems`. 
+
+The [base-devel] group contains Ruby, and `rubygems`. 
 
 ## Install sup via rubygems
 
@@ -24,6 +25,7 @@ If you run into errors, particularly getting stuck on building the `xapian-ruby`
 gem install xapian-ruby
 gem install sup
 ```
+
 ## Alternative install by AUR helper
 ```
 paru/yay/other -S sup
